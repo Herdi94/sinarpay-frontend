@@ -1,4 +1,6 @@
-const API_URL = 'http://127.0.0.1:3000';
+const API_URL =
+  process.env.BASE_API_URL ||
+  'http://127.0.0.1:3000';
 
 export async function api(
   endpoint: string,
